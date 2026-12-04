@@ -48,12 +48,13 @@ The goal: breathe new life into older hardware using OpenCore.
 - ✅ Rear motherboard audio
 - ✅ USB functionality
 - ✅ OpenCore bootloader
+- ✅ Bluetooth compatibility
+- ✅ Wi-Fi compatibility
+
 
 ## ⚠️ Known Issues
 
 - Front headphone and microphone need configuration.
-- Bluetooth compatibility under investigation.
-- Wi-Fi compatibility under investigation.
 - CPU time synchronization needs further investigation.
 - Internal EFI boot configuration being tested.
 
