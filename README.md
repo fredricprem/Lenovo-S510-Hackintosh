@@ -48,9 +48,9 @@ The goal: breathe new life into older hardware using OpenCore.
 - ✅ Rear motherboard audio
 - ✅ USB functionality
 - ✅ OpenCore bootloader
-- ✅ Bluetooth compatibility
+- ✅ TP-Link UB4A Bluetooth — working
+- ✅ Acidanthera BlueToolFixup
 - ✅ Wi-Fi compatibility
-
 
 ## ⚠️ Known Issues
 
